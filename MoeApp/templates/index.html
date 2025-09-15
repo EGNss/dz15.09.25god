@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h1>About User</h1>
+    <form method="post" action="user/">
+        {% csrf_token %}
+        <h2>Name:</h2>
+        <input name="InpName">
+        <h2>Date:</h2>
+        <input name="UserDate" type="date">
+        <h2>Email:</h2>
+        <input name="InpEmail" type="email"><br>
+        <input type="submit" name="btn">
+        
+    </form>
+
+    <form action="action" method="post">
+        {% csrf_token %}
+        <input type="text" name="stud">
+        <input type="text" name="stud">
+        <input type="text" name="stud">
+        <input type="text" name="stud">
+        <input type="submit" value="Отправить">
+    </form> -->
+
+    <form action="user/" method="post">
+        {% csrf_token %}
+        <h1>Ocenki:</h1>
+        <input type="text" name="ocenki"><br>
+        <input type="text" name="ocenki"><br>
+        <input type="text" name="ocenki"><br>
+        <input type="text" name="ocenki"><br>
+        <input type="text" name="ocenki"><br><br>
+
+        <h1>name:</h1>
+        <input type="text" name="name">
+        <h1>surname:</h1>
+        <input type="text" name="surname">
+        <h1>poseshyaemost:</h1>
+        <input type="text" name="poseshyaemost"><br>
+        <input type="submit" value="Отправить">
+    </form>
+</body>
+</html>
